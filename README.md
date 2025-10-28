@@ -12,7 +12,7 @@ This repository provides the pre-trained model and analysis scripts for the pape
 
 ## 📖 Introduction
 
-**PAV-Net** offers a complete, modular solution for automated adrenal volume assessment in opportunistic screening scenarios. It addresses the bottleneck of manual measurements and, for the first time, introduces personalized reference standards.
+This repository offers a complete, modular solution for automated adrenal volume assessment in opportunistic screening scenarios. It addresses the bottleneck of manual measurements and, for the first time, introduces personalized reference standards.
 
 * **Stage 1 (Segmentation):** Automatically segment the adrenal glands from CT images using our adrenal segmentation model trained on **nnU-Net v2**. Two models are provided for thick- and thin-slice scans.
 * **Stage 2 (Quantification):** Use the `calculate_volume.py` script to compute left, right, and total adrenal volumes precisely from the segmentation.
@@ -101,7 +101,7 @@ Use this when some biochemical indicators (e.g., lipids, glucose) are missing. I
 ### **Step 2: Download and Use the Pre-trained Model**
 
 1. **Download the model:**
-   Download the pre-trained adrenal segmentation model `Adrenal_Segmentation_Model.zip` **[here](YOUR_MODEL_DOWNLOAD_LINK)**.
+   Download the pre-trained adrenal segmentation model `nnUNet_trained_models.rar` **[here](https://pan.baidu.com/s/1paPVsIZyBGsZ7JEvVh3Tew?pwd=4hrq)**.
 
 2. **Set nnU-Net environment variables:**
    This is required for nnU-Net to run. Point `nnUNet_results` to the directory where you want models and results stored.
@@ -185,4 +185,4 @@ This project is licensed under the [MIT License](LICENSE).
 
 ## 📧 Contact
 
-* [your-email@example.com](mailto:your-email@example.com)
+* [maoyun1979@163.com](mailto:your-email@example.com)
